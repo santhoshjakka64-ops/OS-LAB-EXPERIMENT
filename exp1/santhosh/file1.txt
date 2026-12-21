@@ -1,4 +1,0 @@
-Welcome to Linux
-Operating Systems Lab
-Learning Linux Commands
-File System Navigation
